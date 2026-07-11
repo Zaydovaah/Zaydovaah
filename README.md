@@ -54,5 +54,4 @@ I specialize in bridging complex financial domains—such as global remittance, 
 Based in Dakar, Senegal — available for **remote engagements and technical consulting worldwide**.
 
 - **Email:** [assane.simbad@gmail.com](mailto:assane.simbad@gmail.com)
-- **LinkedIn:** [Add your LinkedIn URL here]
-- **Portfolio:** [Add your Portfolio URL here]
+- **LinkedIn:** [www.linkedin.com/in/assane-samba-gueye-137b67212]
